@@ -50,10 +50,10 @@ curl -X POST http://localhost:5000/api/leads \
   -d '{"name":"Иван","phone":"+79991234567","message":"Нужен мониторинг WB"}'
 ```
 
-### Просмотр заявок
+### Просмотр заявок в браузере через админку
 
 ```bash
-curl http://localhost:5000/api/leads
+curl http://localhost:5000/admin/
 ```
 
 ---
@@ -91,8 +91,6 @@ leads
 
 ---
 
-## Просмотр заявок в браузере
+## Просмотр заявок в браузере через админку
 
-Откройте: `http://localhost:5000/api/leads`
-
-> ⚠️ В продакшне добавьте авторизацию на GET /api/leads
+Откройте: `http://localhost:5000/admin/` - как пример

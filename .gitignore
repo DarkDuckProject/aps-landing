@@ -1,0 +1,20 @@
+# Зависимости
+node_modules/
+*/node_modules/
+
+# Секреты
+backend/.env
+frontend/.env
+.env
+
+# Билд
+frontend/build/
+frontend/.cache/
+
+# Логи
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
